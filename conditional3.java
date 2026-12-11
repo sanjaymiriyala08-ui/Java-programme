@@ -6,13 +6,13 @@ public class conditional3 {
             int button=sc.nextInt();
 
             switch(button){
-                case 18:
+                case 1:
                     System.out.println("hello");
                     break;
-                case 25:
+                case 2:
                     System.out.println("Namaste");
                     break;
-                case 36:
+                case 3:
                     System.out.println("Bhonjour");
                     break;
                 default:
