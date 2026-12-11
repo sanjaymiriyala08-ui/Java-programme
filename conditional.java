@@ -7,7 +7,6 @@ public class conditional {
 
             if(a>=18){
                 System.out.println("I am adult");
-
             }
             else{
                 System.out.println("I am not an adult");
