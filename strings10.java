@@ -7,9 +7,9 @@ public class strings10 {
 
             for(int i=0;i<name.length();i++){
                 if(name.charAt(i)=='e'){
-                    result+='i';
+                    result+='i';//appends i in place of e
                 }else{
-                    result+=name.charAt(i);
+                    result+=name.charAt(i);// no appends happen
                 }
             }
             System.out.print(result);
